@@ -1,0 +1,10 @@
+form {
+  display: flex;
+  flex-direction: column;
+}
+label {
+  margin-top: 0.5rem;
+}
+input, textarea {
+  margin-bottom: 1rem;
+}

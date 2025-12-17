@@ -1,0 +1,6 @@
+<h2>Contact List</h2>
+<div *ngFor="let contact of contacts" class="card">
+  <h3>{{ contact.firstName }} {{ contact.lastName }}</h3>
+  <p>{{ contact.email }}</p>
+  <a [routerLink]="['/contacts', contact.id]">View</a>
+</div>

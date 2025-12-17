@@ -1,0 +1,11 @@
+<div *ngIf="contact as c">
+  <h2>{{ c.firstName }} {{ c.lastName }}</h2>
+  <p>Email: {{ c.email }}</p>
+  <p>Phone: {{ c.phone }}</p>
+  <p>Company: {{ c.company }}</p>
+  <p>Job Title: {{ c.jobTitle }}</p>
+  <p>Notes: {{ c.notes }}</p>
+
+  <button [routerLink]="['/contacts', c.id, 'edit']">Edit</button>
+  <button (click)="toggleFavorite()">Toggle Favorite</button>
+</div>

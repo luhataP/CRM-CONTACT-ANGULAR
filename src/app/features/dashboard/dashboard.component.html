@@ -1,0 +1,14 @@
+<h2>Dashboard</h2>
+<ul>
+  <li>Total contacts: {{ totalContacts }}</li>
+  <li>Favorites: {{ totalFavorites }}</li>
+  <li>Categories: {{ totalCategories }}</li>
+</ul>
+
+<h3>Recent Contacts</h3>
+<ul>
+  <li *ngFor="let contact of recentContacts">
+    {{ contact.firstName }} {{ contact.lastName }}
+    
+  </li>
+</ul>
